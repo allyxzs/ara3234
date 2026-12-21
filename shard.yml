@@ -1,0 +1,10 @@
+name: ara3234
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Glassblowing Quote Builder — builds an honest glassblowing quote from materials, bench time and margin (ARA 3234, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3234:
+    main: src/main.cr
